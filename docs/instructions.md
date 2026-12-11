@@ -1,0 +1,89 @@
+
+### Type List
+- i32
+- i64
+- f32
+- f64
+- string
+- array
+- object
+
+### Instructions
+- local
+  - local.set
+  - local.get
+  - local.tee
+- i32
+  - i32.add
+  - i32.sub
+  - i32.div_s
+  - i32.div_u
+  - i32.mul_s
+  - i32.mul_u
+  - i32.mod
+  - i32.lsh
+  - i32.rsh
+  - i32.and
+  - i32.or
+  - i32.not
+  - i32.xor
+  - i32.from_f32_s
+  - i32.from_f32_u
+  - i32.from_f64_s
+  - i32.from_f64_u
+  - i32.from_i64_s
+  - i32.from_i64_u
+  - i32.bits_f32
+  - i32.pow
+  - i32.lt_s
+  - i32.lt_u
+  - i32.gt_s
+  - i32.gt_u
+  - i32.ge_s
+  - i32.ge_u
+  - i32.le_s
+  - i32.le_u
+  - i32.eq
+  - i32.neq
+- i64
+  - i64.add
+  - i64.sub
+  - i64.div
+  - i64.mul
+  - i64.mod
+  - i64.lsh
+  - i64.rsh
+  - i64.and
+  - i64.or
+  - i64.not
+  - i64.xor
+  - i64.from_f32
+  - i64.from_f64
+  - i64.from_i32
+  - i64.bits_f64
+  - i64.pow
+  - i64.lt_s
+  - i64.lt_u
+  - i64.gt_s
+  - i64.gt_u
+  - i64.ge_s
+  - i64.ge_u
+  - i64.le_s
+  - i64.le_u
+  - i64.eq
+  - i64.neq
+- f64
+  - f64.add
+  - f64.sub
+  - f64.div
+  - f64.mul
+  - f64.lt
+  - f64.gt
+  - f64.ge
+  - f64.le
+  - f64.eq
+  - f64.neq
+  - i64.from_f32
+  - i64.from_f64
+  - i64.from_i32
+  - i64.bits_f64
