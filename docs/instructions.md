@@ -1,89 +1,87 @@
 
 ### Type List
-- i32
-- i64
-- f32
-- f64
+- int
+- float
 - string
+- func
 - array
 - object
 
 ### Instructions
-- local
-  - local.set
+- `local`
   - local.get
+  - local.set
   - local.tee
-- i32
-  - i32.add
-  - i32.sub
-  - i32.div_s
-  - i32.div_u
-  - i32.mul_s
-  - i32.mul_u
-  - i32.mod
-  - i32.lsh
-  - i32.rsh
-  - i32.and
-  - i32.or
-  - i32.not
-  - i32.xor
-  - i32.from_f32_s
-  - i32.from_f32_u
-  - i32.from_f64_s
-  - i32.from_f64_u
-  - i32.from_i64_s
-  - i32.from_i64_u
-  - i32.bits_f32
-  - i32.pow
-  - i32.lt_s
-  - i32.lt_u
-  - i32.gt_s
-  - i32.gt_u
-  - i32.ge_s
-  - i32.ge_u
-  - i32.le_s
-  - i32.le_u
-  - i32.eq
-  - i32.neq
-- i64
-  - i64.add
-  - i64.sub
-  - i64.div
-  - i64.mul
-  - i64.mod
-  - i64.lsh
-  - i64.rsh
-  - i64.and
-  - i64.or
-  - i64.not
-  - i64.xor
-  - i64.from_f32
-  - i64.from_f64
-  - i64.from_i32
-  - i64.bits_f64
-  - i64.pow
-  - i64.lt_s
-  - i64.lt_u
-  - i64.gt_s
-  - i64.gt_u
-  - i64.ge_s
-  - i64.ge_u
-  - i64.le_s
-  - i64.le_u
-  - i64.eq
-  - i64.neq
-- f64
-  - f64.add
-  - f64.sub
-  - f64.div
-  - f64.mul
-  - f64.lt
-  - f64.gt
-  - f64.ge
-  - f64.le
-  - f64.eq
-  - f64.neq
-  - i64.from_f32
-  - i64.from_f64
-  - i64.from_i32
-  - i64.bits_f64
+- `global`
+  - global.get
+  - global.set
+  - global.tee
+- `func`
+  - func.call
+  - func.const
+- `int`
+  - int.const: () -> int
+  - int.add: (int, int) -> int
+  - int.sub: (int, int) -> int
+  - int.mul: (int, int) -> int
+  - int.div: (int, int) -> int
+  - int.mod: (int, int) -> int
+  - int.pow: (int, int) -> int
+  - int.neg: (int, int) -> int
+  - int.and: (int, int) -> int
+  - int.or: (int, int) -> int
+  - int.not: (int) -> int
+  - int.shl: (int, int) -> int
+  - int.shr: (int, int) -> int
+  - int.from_float: (float) -> int
+  - int.eq: (int, int) -> int
+  - int.neq: (int, int) -> int
+  - int.gt: (int, int) -> int
+  - int.ge: (int, int) -> int
+  - int.lt: (int, int) -> int
+  - int.le: (int, int) -> int
+- `float`
+  - float.const: (float) -> float
+  - float.add: (float, float) -> float
+  - float.sub: (float, float) -> float
+  - float.mul: (float, float) -> float
+  - float.div: (float, float) -> float
+  - float.pow: (float, float) -> float
+  - float.floor: (float) -> float
+  - float.ceil: (float) -> float
+  - float.from_int: (int) -> float
+  - float.eq: (float, float) -> int
+  - float.neq: (float, float) -> int
+  - float.gt: (float, float) -> int
+  - float.ge: (float, float) -> int
+  - float.lt: (float, float) -> int
+  - float.le: (float, float) -> int
+  - float.to_bits: (float) -> int
+  - float.from_bits: (int) -> float
+- `string`
+  - string.const: () -> string
+  - string.add: (string, string) -> string
+  - string.char: (int) -> string
+  - string.char_at: (string, int) -> int
+  - string.at: (string, int) -> string
+  - string.len: (string) -> int
+- `table`
+  - table.get_int:
+  - table.get_float:
+  - table.get_string:
+  - table.get_table:
+  - table.get_func (id)
+  - table.set_int:
+  - table.set_float:
+  - table.set_string:
+  - table.set_table:
+  - table.set_func
+  - table.has
+  - table.insert:
+  - table.remove:
+  - table.len:
+- misc:
+  - call
+  - dup
+  - panic
+  - drop
